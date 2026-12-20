@@ -1,5 +1,7 @@
 # 内容工坊 2.1 · 小红书图文优先
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 在原有内容工坊上增量更新。支持同平台多个不同定位账号，将经营资料、账号定位、本次表达视角和内容目标分别配置；不按商户/博主身份锁定流程。
 
 ## 第二轮
@@ -43,3 +45,7 @@
 解压源码包，进入web目录，Node.js 22.13+：`npm ci` → `npm run check` → `npm test` → `npm run build` → `npm run package`。
 
 `index.html`已内联全部应用资源，根目录可直接部署。GitHub Pages继续使用main分支根目录。修改后同步更新网页、文档与源码包。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（source-available 协议，详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。
